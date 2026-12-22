@@ -1561,6 +1561,28 @@
       "serie": "",
       "tomo": "",
       "creado": 1797958784213
+    },
+    {
+      "id": "mxyy9zwl",
+      "titulo": "Charlie y la fábrica de chocolate",
+      "autor": "Roald Dahl",
+      "editorial": "Alfaguara clásicos",
+      "precio": 270,
+      "genero": "Novela",
+      "estado": "disponible",
+      "nota": "",
+      "foto": "fotos/charlie-y-la-fabrica-de-chocolate-mxyy9zwl0.jpg",
+      "thumb": "fotos/m/charlie-y-la-fabrica-de-chocolate-mxyy9zwl0.jpg",
+      "fotos": [
+        "fotos/charlie-y-la-fabrica-de-chocolate-mxyy9zwl0.jpg"
+      ],
+      "thumbs": [
+        "fotos/m/charlie-y-la-fabrica-de-chocolate-mxyy9zwl0.jpg"
+      ],
+      "novedad": false,
+      "serie": "",
+      "tomo": "",
+      "creado": 1797958850606
     }
   ]
 }
