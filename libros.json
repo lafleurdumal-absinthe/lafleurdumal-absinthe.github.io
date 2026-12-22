@@ -1495,12 +1495,28 @@
       "serie": "",
       "tomo": "",
       "creado": 1794455490756
+    },
+    {
+      "id": "mxyy3myt",
+      "titulo": "James y el melocotón gigante",
+      "autor": "Roald Dahl",
+      "editorial": "Alfaguara clásicos",
+      "precio": 160,
+      "genero": "Novela",
+      "estado": "disponible",
+      "nota": "",
+      "foto": "fotos/james-y-el-melocoton-gigante-mxyy3myu0.jpg",
+      "thumb": "fotos/m/james-y-el-melocoton-gigante-mxyy3myu0.jpg",
+      "fotos": [
+        "fotos/james-y-el-melocoton-gigante-mxyy3myu0.jpg"
+      ],
+      "thumbs": [
+        "fotos/m/james-y-el-melocoton-gigante-mxyy3myu0.jpg"
+      ],
+      "novedad": false,
+      "serie": "",
+      "tomo": "",
+      "creado": 1797958553907
     }
-  ],
-  "ofertas": {
-    "nombre": "Ofertas",
-    "desde": "2026-11-22",
-    "hasta": "2026-11-22",
-    "activa": true
-  }
+  ]
 }
